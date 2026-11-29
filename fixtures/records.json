@@ -1,0 +1,138 @@
+{
+  "thresholds": [
+    70,
+    73
+  ],
+  "summaries": [
+    {
+      "id": "S1",
+      "device": "N1",
+      "calibration": 1,
+      "span": [
+        0,
+        8
+      ],
+      "buckets": [
+        [
+          60,
+          70,
+          2
+        ],
+        [
+          70,
+          80,
+          6
+        ]
+      ],
+      "format": "hist"
+    },
+    {
+      "id": "S2",
+      "device": "N1",
+      "calibration": 1,
+      "span": [
+        4,
+        12
+      ],
+      "bounds": [
+        [
+          70,
+          75,
+          5
+        ],
+        [
+          75,
+          80,
+          3
+        ]
+      ],
+      "format": "bbox"
+    },
+    {
+      "id": "S3",
+      "device": "N2",
+      "calibration": 2,
+      "span": [
+        4,
+        12
+      ],
+      "bounds": [
+        [
+          65,
+          70,
+          8
+        ]
+      ],
+      "format": "bbox"
+    }
+  ],
+  "events": [
+    {
+      "device": "N1",
+      "span": [
+        2,
+        8
+      ],
+      "kind": "located"
+    },
+    {
+      "device": "N1",
+      "span": [
+        4,
+        6
+      ],
+      "kind": "source",
+      "values": [
+        72,
+        75
+      ],
+      "base": 1
+    },
+    {
+      "device": "N1",
+      "span": [
+        6,
+        8
+      ],
+      "kind": "evicted"
+    }
+  ],
+  "offers": [
+    {
+      "device": "N1",
+      "span": [
+        0,
+        4
+      ],
+      "bytes": 4
+    },
+    {
+      "device": "N1",
+      "span": [
+        4,
+        8
+      ],
+      "bytes": 4
+    },
+    {
+      "device": "N2",
+      "span": [
+        4,
+        8
+      ],
+      "bytes": 4
+    }
+  ],
+  "budget": 4,
+  "published": [
+    {
+      "id": "R70",
+      "threshold": 70,
+      "summaryIds": [
+        "S1",
+        "S3"
+      ],
+      "edition": 1
+    }
+  ]
+}
